@@ -1,3 +1,34 @@
+#pgzero
+import math
+import time
+
+WIDTH = 600
+HEIGHT = 300
+
+TITLE = "Bubble story"
+FPS = 600
+
+# ---------------- OBJETOS ----------------
+cell = Actor('stone', size=(66,33))
+cell1 = Actor('grass', size=(66,33))
+p1 = Actor("character_green_walk_a", (100, 140), size=(150,150))
+p2 = Actor("character_yellow_walk_a", (300, 140), size=(150,150))
+p3 = Actor("character_beige_walk_a", (500, 140), size=(150,150))
+p1g = Actor("greenidle", size=(75,75))
+p1g.pos = (WIDTH // 2, 100)
+base_y = p1g.y
+
+menuin2 = Actor("background_fade_trees", size=(600,300))
+menuin = Actor("menu11", size=(600,300))
+menugame = Actor("background_color_hills", size=(600,300))
+buttons = Actor("button", (300,150), size=(150,50))
+
+mode = "menu1"
+
+# ---------------- MAPA ----------------
+map_width_blocks = 60
+map_height_blocks = 12
+my_map = [[0 for _ in range(map_width_blocks)] for _ in range(map_height_blocks)]
 
 # Camada de pedra e terra
 for x in range(map_width_blocks):
